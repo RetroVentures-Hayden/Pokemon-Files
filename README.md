@@ -2,6 +2,8 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retroventures_hayden)
 
+📸 Instagram: [@triple_dino07](https://www.instagram.com/p/DhBWDQ2kx8_/)
+
 **Last updated: October 31, 2026** · **V2:** 139 games · 97 consoles
 
 A free, complete checklist of **every Pokémon video game** and **every special-edition Pokémon console / handheld**, in one spreadsheet — something that surprisingly wasn't available anywhere for free.
